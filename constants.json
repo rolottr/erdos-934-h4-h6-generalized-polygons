@@ -1,0 +1,30 @@
+{
+  "problem": "Erdos #934 (Erdos-Nesetril distant edges in bounded-degree graphs)",
+  "claim_scope": "PARTIAL",
+  "theorems": {
+    "t4_generalized_quadrangle": {
+      "formula": "h_4(Delta) >= Delta^4 - 2*Delta^3 + 2*Delta^2 + floor(Delta/2) + 1",
+      "domain": "Delta = q + 1 for every prime power q >= 2 (any GQ(q, q), e.g., symplectic W(q))",
+      "improvement_over_base_Wq": "+floor(Delta/2)",
+      "improvement_over_1edge_subdivision": "+floor(Delta/2) - 1 (strictly positive for all q >= 3)"
+    },
+    "t6_generalized_hexagon": {
+      "formula": "h_6(Delta) >= Delta^6 - 4*Delta^5 + 7*Delta^4 - 6*Delta^3 + 3*Delta^2 + floor(Delta/2) + 1",
+      "domain": "Delta = q + 1 for every prime power q >= 2 (any GH(q, q), e.g., split Cayley H(q))",
+      "improvement_over_base_Hq": "+floor(Delta/2)",
+      "improvement_over_1edge_subdivision": "+floor(Delta/2) - 1 (strictly positive for all q >= 3)"
+    }
+  },
+  "verified_instances_t4": [
+    {"name": "W(2)", "q": 2, "Delta": 3, "k": 1, "V": 31, "base_E": 45, "subdiv_E": 46, "apex_E": 46, "h4_lower_bound": 47, "note": "Matches exact h_4(3)=47"},
+    {"name": "W(3)", "q": 3, "Delta": 4, "k": 2, "V": 81, "base_E": 160, "subdiv_E": 161, "apex_E": 162, "h4_lower_bound": 163, "far_flag_neg_ctrl_max_ep_dist": 4},
+    {"name": "W(4)", "q": 4, "Delta": 5, "k": 2, "V": 171, "base_E": 425, "subdiv_E": 426, "apex_E": 427, "h4_lower_bound": 428, "far_flag_neg_ctrl_max_ep_dist": 4},
+    {"name": "W(5)", "q": 5, "Delta": 6, "k": 3, "V": 313, "base_E": 936, "subdiv_E": 937, "apex_E": 939, "h4_lower_bound": 940, "far_flag_neg_ctrl_max_ep_dist": 4},
+    {"name": "W(7)", "q": 7, "Delta": 8, "k": 4, "V": 801, "base_E": 3200, "subdiv_E": 3201, "apex_E": 3204, "h4_lower_bound": 3205, "far_flag_neg_ctrl_max_ep_dist": 4}
+  ],
+  "verified_instances_t6": [
+    {"name": "H(2)", "q": 2, "Delta": 3, "k": 1, "V": 127, "base_E": 189, "subdiv_E": 190, "apex_E": 190, "h6_lower_bound": 191, "note": "Matches 1-edge subdivision"},
+    {"name": "H(3)", "q": 3, "Delta": 4, "k": 2, "V": 729, "base_E": 1456, "subdiv_E": 1457, "apex_E": 1458, "h6_lower_bound": 1459, "far_flag_neg_ctrl_max_ep_dist": 6},
+    {"name": "H(4)", "q": 4, "Delta": 5, "k": 2, "V": 2731, "base_E": 6825, "subdiv_E": 6826, "apex_E": 6827, "h6_lower_bound": 6828, "far_flag_neg_ctrl_max_ep_dist": 6}
+  ]
+}

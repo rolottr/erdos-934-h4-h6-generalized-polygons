@@ -1,0 +1,4 @@
+VIOLATION: edge (13,41) and edge (4,44) have endpoint distance > 3
+self_test_exit=10
+CONTROL_OK
+control_exit=0

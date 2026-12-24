@@ -1,0 +1,19 @@
+=== Independent C++17 Verification: t = 4 (W(q)) ===
+  PASS W(2) Delta=3 k=1 |V|=31 |E|=46 max_deg=3 max_ep_dist=3 => h_4(3) >= 47
+  PASS W(3) Delta=4 k=2 |V|=81 |E|=162 max_deg=4 max_ep_dist=3 => h_4(4) >= 163
+    PASS NEG-CTRL far_flags W(3): max_ep_dist=4 > 3
+  PASS W(4) Delta=5 k=2 |V|=171 |E|=427 max_deg=5 max_ep_dist=3 => h_4(5) >= 428
+    PASS NEG-CTRL far_flags W(4): max_ep_dist=4 > 3
+  PASS W(5) Delta=6 k=3 |V|=313 |E|=939 max_deg=6 max_ep_dist=3 => h_4(6) >= 940
+    PASS NEG-CTRL far_flags W(5): max_ep_dist=4 > 3
+  PASS W(7) Delta=8 k=4 |V|=801 |E|=3204 max_deg=8 max_ep_dist=3 => h_4(8) >= 3205
+    PASS NEG-CTRL far_flags W(7): max_ep_dist=4 > 3
+
+=== Independent C++17 Verification: t = 6 (H(q)) ===
+  PASS H(2) Delta=3 k=1 |V|=127 |E|=190 max_deg=3 max_ep_dist=5 => h_6(3) >= 191
+  PASS H(3) Delta=4 k=2 |V|=729 |E|=1458 max_deg=4 max_ep_dist=5 => h_6(4) >= 1459
+    PASS NEG-CTRL far_flags H(3): max_ep_dist=6 > 5
+  PASS H(4) Delta=5 k=2 |V|=2731 |E|=6827 max_deg=5 max_ep_dist=5 => h_6(5) >= 6828
+    PASS NEG-CTRL far_flags H(4): max_ep_dist=6 > 5
+
+ALL C++17 CHECKS PASSED in 173.672 ms

@@ -1,0 +1,19 @@
+=== t = 4: Symplectic Generalized Quadrangles W(q) ===
+  W(2) Delta=3 k=1: base |E|=45 -> apex |E|=46 (h_4(3) >= 47) | OK: |V|=31, |E|=46, max_deg=3, max_ep_dist<=3 (diam L(G)<=4) [0.000s]
+  W(3) Delta=4 k=2: base |E|=160 -> apex |E|=162 (h_4(4) >= 163) | OK: |V|=81, |E|=162, max_deg=4, max_ep_dist<=3 (diam L(G)<=4) [0.001s]
+    NEG-CTRL far_flags W(3): correctly REJECTED -> VIOLATION: edge (13,41) and edge (4,44) have endpoint distance > 3
+  W(4) Delta=5 k=2: base |E|=425 -> apex |E|=427 (h_4(5) >= 428) | OK: |V|=171, |E|=427, max_deg=5, max_ep_dist<=3 (diam L(G)<=4) [0.004s]
+    NEG-CTRL far_flags W(4): correctly REJECTED -> VIOLATION: edge (21,86) and edge (5,90) have endpoint distance > 3
+  W(5) Delta=6 k=3: base |E|=936 -> apex |E|=939 (h_4(6) >= 940) | OK: |V|=313, |E|=939, max_deg=6, max_ep_dist<=3 (diam L(G)<=4) [0.015s]
+    NEG-CTRL far_flags W(5): correctly REJECTED -> VIOLATION: edge (31,157) and edge (6,162) have endpoint distance > 3
+  W(7) Delta=8 k=4: base |E|=3200 -> apex |E|=3204 (h_4(8) >= 3205) | OK: |V|=801, |E|=3204, max_deg=8, max_ep_dist<=3 (diam L(G)<=4) [0.091s]
+    NEG-CTRL far_flags W(7): correctly REJECTED -> VIOLATION: edge (57,401) and edge (8,408) have endpoint distance > 3
+
+=== t = 6: Split Cayley Generalized Hexagons H(q) ===
+  H(2) Delta=3 k=1: base |E|=189 -> apex |E|=190 (h_6(3) >= 191) | OK: |V|=127, |E|=190, max_deg=3, max_ep_dist<=5 (diam L(G)<=6) [0.003s]
+  H(3) Delta=4 k=2: base |E|=1456 -> apex |E|=1458 (h_6(4) >= 1459) | OK: |V|=729, |E|=1458, max_deg=4, max_ep_dist<=5 (diam L(G)<=6) [0.070s]
+    NEG-CTRL far_flags H(3): correctly REJECTED -> VIOLATION: edge (121,369) and edge (4,381) have endpoint distance > 5
+  H(4) Delta=5 k=2: base |E|=6825 -> apex |E|=6827 (h_6(5) >= 6828) | OK: |V|=2731, |E|=6827, max_deg=5, max_ep_dist<=5 (diam L(G)<=6) [0.819s]
+    NEG-CTRL far_flags H(4): correctly REJECTED -> VIOLATION: edge (341,1371) and edge (5,1391) have endpoint distance > 5
+
+ALL CHECKS PASSED in 1.262s
